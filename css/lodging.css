@@ -1,0 +1,266 @@
+/* ========================================================
+   屏東補助旅遊 — 旅宿指南（含頂部橫向篩選 + 表格）
+   ======================================================== */
+
+.lodging-page {
+  max-width: calc(var(--container) + 2 * var(--pad-x));
+  margin: 0 auto;
+  padding: 24px var(--pad-x) 80px;
+}
+
+/* ─── INLINE FILTER (inside results-head) ─── */
+.lodging-filter {
+  display: flex; align-items: center; gap: 8px;
+  flex-wrap: wrap;
+  margin: 0;
+}
+.filter-clear {
+  font-size: 13px; color: var(--muted);
+  background: none; border: none;
+  cursor: pointer; font-family: inherit;
+  text-decoration: underline;
+  padding: 0 4px;
+}
+.filter-clear:hover { color: var(--primary); }
+
+/* Chip-style checkbox */
+.filter-opt {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 34px; padding: 0 14px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--rounded-pill);
+  background: var(--canvas);
+  color: var(--body);
+  font-size: 13px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.15s;
+}
+.filter-opt:hover { border-color: var(--ink); color: var(--ink); }
+.filter-opt input[type="checkbox"] {
+  appearance: none;
+  width: 0; height: 0; padding: 0; margin: 0;
+  position: absolute;
+}
+.filter-opt:has(input:checked) {
+  background: var(--ink);
+  color: white;
+  border-color: var(--ink);
+}
+.filter-opt-count {
+  font-size: 11px; color: var(--muted);
+}
+.filter-opt:has(input:checked) .filter-opt-count { color: rgba(255,255,255,0.7); }
+
+/* Price range */
+.filter-price {
+  display: flex; align-items: center; gap: 8px;
+}
+.filter-price input {
+  width: 90px;
+  height: 34px; padding: 0 12px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--rounded-pill);
+  font-size: 13px;
+  font-family: inherit;
+  color: var(--ink);
+  background: var(--canvas);
+}
+.filter-price input:focus {
+  outline: none; border-color: var(--ink);
+}
+.filter-price span { color: var(--muted); font-size: 13px; }
+
+/* ─── RESULTS HEAD ─── */
+.results-head {
+  display: flex; align-items: center;
+  gap: 16px; margin-bottom: 16px;
+}
+.results-count {
+  font-size: 18px; font-weight: 600; color: var(--ink);
+  letter-spacing: -0.2px;
+  flex-shrink: 0;
+}
+.results-count b { color: var(--primary); }
+.results-sort {
+  display: flex; align-items: center; gap: 8px;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+.sort-select {
+  height: 38px; padding: 0 36px 0 14px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--rounded-sm);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%233B4338' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+.sort-select:focus { outline: none; border-color: var(--ink); }
+
+/* ─── RESULTS TABLE ─── */
+.results-table-wrap {
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 0;
+  overflow: hidden;
+}
+.lodging-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Inter', 'Noto Sans TC', sans-serif;
+  font-size: 14px;
+}
+.lodging-table thead {
+  background: var(--primary);
+  color: white;
+}
+.lodging-table th {
+  text-align: left;
+  font-size: 13px; font-weight: 600;
+  padding: 14px 18px;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+.lodging-table th.th-right { text-align: right; }
+.lodging-table tbody tr {
+  border-top: 1px solid var(--hairline-soft);
+  transition: background 0.15s;
+  cursor: pointer;
+}
+.lodging-table tbody tr:hover { background: var(--neutral-hover); }
+.lodging-table td {
+  padding: 14px 18px;
+  vertical-align: middle;
+  color: var(--ink);
+  font-family: 'Inter', 'Noto Sans TC', sans-serif;
+}
+.td-num {
+  color: var(--muted);
+  font-size: 13px; font-weight: 500;
+  width: 64px;
+}
+.td-name {
+  font-weight: 700; font-size: 15px;
+  letter-spacing: -0.2px;
+  min-width: 180px;
+  color: var(--ink);
+}
+.td-name small {
+  display: block;
+  font-size: 12px; font-weight: 400;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.td-type-badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 12px; font-weight: 600;
+  padding: 5px 12px 5px 8px;
+  border-radius: var(--rounded-pill);
+  background: var(--surface-soft);
+  color: var(--ink);
+  white-space: nowrap;
+}
+.td-type-badge .material-symbols-outlined {
+  font-size: 14px; color: var(--primary);
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 20;
+}
+.td-area {
+  color: var(--body);
+  white-space: nowrap;
+}
+.td-amenities {
+  min-width: 140px;
+  line-height: 1.9;
+}
+.td-amenities .amenity {
+  padding: 3px 9px;
+  font-size: 11px;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+.amenity {
+  display: inline-flex; align-items: center; gap: 3px;
+  font-size: 12px; color: var(--body);
+  background: var(--surface-soft);
+  padding: 4px 10px; border-radius: var(--rounded-pill);
+  white-space: nowrap;
+}
+.amenity .material-symbols-outlined {
+  font-size: 13px; color: var(--primary);
+}
+.td-price {
+  text-align: right;
+  white-space: nowrap;
+  min-width: 110px;
+}
+.td-price .lodging-original {
+  font-size: 11px; color: var(--muted);
+  text-decoration: line-through;
+}
+.td-price .lodging-final {
+  font-size: 16px; font-weight: 700; color: var(--primary);
+  letter-spacing: -0.2px;
+}
+.td-price .lodging-final small {
+  font-size: 11px; font-weight: 400; color: var(--muted);
+  margin-left: 2px;
+}
+.td-action {
+  text-align: right;
+  white-space: nowrap;
+  width: 80px;
+}
+.td-action a {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 13px; font-weight: 500;
+  color: var(--primary);
+}
+.td-action a:hover { text-decoration: underline; }
+.results-empty {
+  text-align: center; padding: 80px 24px;
+  color: var(--muted);
+}
+.results-empty .material-symbols-outlined {
+  font-size: 48px; color: var(--hairline);
+  margin-bottom: 16px;
+}
+
+/* ─── PAGINATION ─── */
+.pagination {
+  display: flex; justify-content: center; align-items: center;
+  gap: 6px; margin-top: 32px;
+}
+.page-btn {
+  min-width: 38px; height: 38px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--rounded-sm);
+  background: var(--surface);
+  color: var(--body);
+  font-size: 14px; font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 0 8px;
+  font-family: inherit;
+}
+.page-btn:hover { border-color: var(--ink); color: var(--ink); }
+.page-btn.active { background: var(--ink); color: white; border-color: var(--ink); }
+.page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.page-btn .material-symbols-outlined { font-size: 18px; }
+
+/* Mobile elements only show on mobile */
+.filter-mobile-toggle, .filter-mobile-close, .filter-backdrop { display: none; }
+
+/* ─── MOBILE ─── */
+@media (max-width: 900px) {
+  .lodging-page { padding: 16px 20px 60px; }
+  .results-table-wrap { overflow-x: auto; }
+  .lodging-table { min-width: 720px; }
+  .lodging-table th, .lodging-table td { padding: 12px 14px; }
+}

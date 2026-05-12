@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>申請補助｜屏東補助旅遊</title>
+<meta name="description" content="2026 屏東國旅住宿補助線上申請表單，3 分鐘完成。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/apply.css">
+</head>
+<body>
+
+<!-- TOP NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-icon" viewBox="0 0 588 1054" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M 109 75 L 104 80 L 96 117 L 97 147 L 91 170 L 92 204 L 72 255 L 73 296 L 79 308 L 78 327 L 64 354 L 62 384 L 50 418 L 42 425 L 26 424 L 24 430 L 38 437 L 51 438 L 58 451 L 72 453 L 79 463 L 91 466 L 97 472 L 100 485 L 105 491 L 143 508 L 214 557 L 229 572 L 238 590 L 255 606 L 258 614 L 277 635 L 285 664 L 284 682 L 298 694 L 316 725 L 321 762 L 345 830 L 343 846 L 331 853 L 334 877 L 319 908 L 343 954 L 340 990 L 348 995 L 351 1006 L 361 1008 L 374 1005 L 378 982 L 386 975 L 398 975 L 422 986 L 436 987 L 446 997 L 465 1001 L 482 1024 L 491 1029 L 491 1015 L 474 993 L 472 975 L 476 966 L 477 946 L 489 937 L 502 935 L 508 923 L 523 907 L 535 900 L 530 856 L 539 836 L 526 817 L 526 809 L 532 797 L 529 784 L 532 769 L 531 735 L 536 722 L 532 715 L 531 697 L 507 703 L 489 695 L 474 682 L 451 684 L 448 681 L 452 658 L 442 654 L 429 641 L 429 633 L 441 620 L 438 598 L 418 581 L 396 570 L 395 558 L 404 547 L 408 528 L 416 522 L 432 522 L 437 515 L 436 492 L 422 488 L 415 481 L 404 477 L 407 448 L 417 440 L 408 405 L 397 388 L 400 370 L 397 346 L 404 340 L 412 324 L 412 308 L 427 276 L 448 251 L 449 225 L 466 224 L 476 218 L 490 218 L 513 197 L 544 193 L 551 183 L 553 158 L 563 134 L 563 125 L 556 115 L 544 111 L 530 99 L 525 80 L 510 72 L 500 57 L 487 54 L 466 61 L 454 71 L 442 71 L 436 67 L 427 50 L 416 46 L 387 26 L 375 28 L 354 47 L 329 50 L 326 47 L 325 31 L 318 24 L 276 32 L 263 38 L 244 39 L 234 44 L 230 53 L 194 88 L 183 88 L 170 83 L 144 86 L 117 75 Z" fill="currentColor"/></svg>
+      <span class="logo-text">屏東補助旅遊</span>
+    </a>
+    <div class="nav-tabs">
+      <a href="index.html" class="nav-tab">首頁</a>
+      <a href="about.html" class="nav-tab">關於我們</a>
+      <a href="news.html" class="nav-tab">最新消息</a>
+      <a href="lodging.html" class="nav-tab">旅宿指南</a>
+    </div>
+    <div class="nav-right">
+      <a href="apply.html" class="nav-link">申請表單</a>
+      <button class="nav-lang" aria-label="切換語言">
+        <span class="material-symbols-outlined flag">language</span>
+        <span>中文</span>
+        <span class="material-symbols-outlined caret">expand_more</span>
+      </button>
+      <button class="nav-mobile-trigger" aria-label="開啟選單" aria-expanded="false">
+        <span class="material-symbols-outlined icon-lg">menu</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <div class="page-header-inner">
+    <nav class="crumb">
+      <a href="index.html">首頁</a>
+      <span class="material-symbols-outlined">chevron_right</span>
+      <span>申請補助</span>
+    </nav>
+    <div class="page-h1-row">
+      <h1 class="page-h1">填寫表單，3 分鐘搞定。</h1>
+    </div>
+    <p class="page-header-sub">退房後 14 日內請完成申請，準備好身分證、住宿發票與匯款帳戶資料，全程線上送出。</p>
+  </div>
+</header>
+
+<!-- APPLY LAYOUT -->
+<div class="apply-layout">
+
+  <!-- PROGRESS SIDEBAR -->
+  <aside class="progress">
+    <div class="progress-title">申請進度</div>
+    <ol class="progress-steps">
+      <li class="progress-step active" data-step="0">
+        <span class="progress-bullet">1</span>
+        <div>
+          <div class="progress-step-title">申請人資料</div>
+          <div class="progress-step-desc">姓名、身分證、聯絡方式</div>
+        </div>
+      </li>
+      <li class="progress-step" data-step="1">
+        <span class="progress-bullet">2</span>
+        <div>
+          <div class="progress-step-title">住宿資訊</div>
+          <div class="progress-step-desc">旅宿、日期、人數</div>
+        </div>
+      </li>
+      <li class="progress-step" data-step="2">
+        <span class="progress-bullet">3</span>
+        <div>
+          <div class="progress-step-title">上傳憑證</div>
+          <div class="progress-step-desc">身分證、發票</div>
+        </div>
+      </li>
+      <li class="progress-step" data-step="3">
+        <span class="progress-bullet">4</span>
+        <div>
+          <div class="progress-step-title">匯款帳戶</div>
+          <div class="progress-step-desc">銀行帳號</div>
+        </div>
+      </li>
+      <li class="progress-step" data-step="4">
+        <span class="progress-bullet">5</span>
+        <div>
+          <div class="progress-step-title">確認送出</div>
+          <div class="progress-step-desc">同意條款並送出</div>
+        </div>
+      </li>
+    </ol>
+  </aside>
+
+  <!-- FORM -->
+  <form class="apply-form" novalidate>
+
+    <!-- SECTION 1: 申請人資料 -->
+    <section class="form-section" id="section-applicant">
+      <div class="form-section-head">
+        <div class="form-section-num">01</div>
+        <div>
+          <div class="form-section-title">申請人資料</div>
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-field">
+          <label class="form-label">姓名 <span class="required">*</span></label>
+          <input class="form-input" type="text" name="name" placeholder="如身分證所載" required>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+        <div class="form-field">
+          <label class="form-label">身分證字號 <span class="required">*</span></label>
+          <input class="form-input" type="text" name="id" placeholder="A123456789" pattern="^[A-Z][12]\d{8}$" maxlength="10" required>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+        <div class="form-field">
+          <label class="form-label">出生年月日 <span class="required">*</span></label>
+          <input class="form-input" type="date" name="birthday" required>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+        <div class="form-field">
+          <label class="form-label">聯絡電話 <span class="required">*</span></label>
+          <input class="form-input" type="tel" name="phone" placeholder="0912345678" required>
+          <span class="form-hint">9 開頭 10 碼手機號碼</span>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+        <div class="form-field form-row-full">
+          <label class="form-label">Email <span class="required">*</span></label>
+          <input class="form-input" type="email" name="email" placeholder="you@example.com" required>
+          <span class="form-hint">補助審核結果將以此 Email 通知</span>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 住宿資訊 -->
+    <section class="form-section" id="section-stay">
+      <div class="form-section-head">
+        <div class="form-section-num">02</div>
+        <div>
+          <div class="form-section-title">住宿資訊</div>
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-field form-row-full">
+          <label class="form-label">旅宿名稱 <span class="required">*</span></label>
+          <input class="form-input" type="text" name="hotel" placeholder="例：海芋民宿" required>
+          <span class="form-hint">請填寫合作旅宿正式名稱，可至「旅宿指南」查詢</span>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+        <div class="form-field">
+          <label class="form-label">旅宿類別 <span class="required">*</span></label>
+          <select class="form-select" name="hotel-type" required>
+            <option value="">請選擇</option>
+            <option value="bnb">合法民宿</option>
+            <option value="hotel">合法旅館</option>
+            <option value="key">金鑰獎友善旅宿</option>
+          </select>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+        <div class="form-field">
+          <label class="form-label">所在地區 <span class="required">*</span></label>
+          <select class="form-select" name="hotel-area" required>
+            <option value="">請選擇</option>
+            <option value="kenting">墾丁</option>
+            <option value="hengchun">恆春</option>
+            <option value="liuqiu">小琉球</option>
+            <option value="donggang">東港</option>
+            <option value="wutai">霧台</option>
+            <option value="mudan">牡丹</option>
+            <option value="other">其他</option>
+          </select>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+        <div class="form-field">
+          <label class="form-label">入住日期 <span class="required">*</span></label>
+          <input class="form-input" type="date" name="check-in" required>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+        <div class="form-field">
+          <label class="form-label">退房日期 <span class="required">*</span></label>
+          <input class="form-input" type="date" name="check-out" required>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+        <div class="form-field">
+          <label class="form-label">房間數 <span class="required">*</span></label>
+          <input class="form-input" type="number" name="rooms" min="1" max="5" value="1" required>
+          <span class="form-hint">每人最多申請 2 房</span>
+        </div>
+        <div class="form-field">
+          <label class="form-label">入住人數 <span class="required">*</span></label>
+          <input class="form-input" type="number" name="guests" min="1" max="20" value="2" required>
+        </div>
+        <div class="form-field form-row-full">
+          <label class="form-label">發票號碼 <span class="required">*</span></label>
+          <input class="form-input" type="text" name="receipt" placeholder="例：AB12345678" required>
+          <span class="form-hint">請對照住宿發票或收據上方號碼填寫</span>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: 上傳憑證 -->
+    <section class="form-section" id="section-upload">
+      <div class="form-section-head">
+        <div class="form-section-num">03</div>
+        <div>
+          <div class="form-section-title">上傳憑證</div>
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-field">
+          <label class="form-label">身分證正面 <span class="required">*</span></label>
+          <label class="file-upload">
+            <input type="file" name="id-front" accept="image/jpeg,image/png,application/pdf" required>
+            <div class="file-upload-icon">
+              <span class="material-symbols-outlined">badge</span>
+            </div>
+            <div class="file-upload-text">點擊上傳或拖拉檔案</div>
+            <div class="file-upload-hint">JPG、PNG、PDF，最大 5MB</div>
+            <div class="file-preview">
+              <div class="file-preview-icon">
+                <span class="material-symbols-outlined">description</span>
+              </div>
+              <div class="file-preview-info">
+                <div class="file-preview-name"></div>
+                <div class="file-preview-size"></div>
+              </div>
+              <button type="button" class="file-remove" aria-label="移除">
+                <span class="material-symbols-outlined">close</span>
+              </button>
+            </div>
+          </label>
+        </div>
+        <div class="form-field">
+          <label class="form-label">身分證反面 <span class="required">*</span></label>
+          <label class="file-upload">
+            <input type="file" name="id-back" accept="image/jpeg,image/png,application/pdf" required>
+            <div class="file-upload-icon">
+              <span class="material-symbols-outlined">badge</span>
+            </div>
+            <div class="file-upload-text">點擊上傳或拖拉檔案</div>
+            <div class="file-upload-hint">JPG、PNG、PDF，最大 5MB</div>
+            <div class="file-preview">
+              <div class="file-preview-icon">
+                <span class="material-symbols-outlined">description</span>
+              </div>
+              <div class="file-preview-info">
+                <div class="file-preview-name"></div>
+                <div class="file-preview-size"></div>
+              </div>
+              <button type="button" class="file-remove" aria-label="移除">
+                <span class="material-symbols-outlined">close</span>
+              </button>
+            </div>
+          </label>
+        </div>
+        <div class="form-field form-row-full">
+          <label class="form-label">住宿發票或收據 <span class="required">*</span></label>
+          <label class="file-upload">
+            <input type="file" name="invoice" accept="image/jpeg,image/png,application/pdf" required>
+            <div class="file-upload-icon">
+              <span class="material-symbols-outlined">receipt_long</span>
+            </div>
+            <div class="file-upload-text">點擊上傳或拖拉檔案</div>
+            <div class="file-upload-hint">需清楚顯示旅宿名稱、入住日期、發票號碼。JPG、PNG、PDF，最大 10MB</div>
+            <div class="file-preview">
+              <div class="file-preview-icon">
+                <span class="material-symbols-outlined">description</span>
+              </div>
+              <div class="file-preview-info">
+                <div class="file-preview-name"></div>
+                <div class="file-preview-size"></div>
+              </div>
+              <button type="button" class="file-remove" aria-label="移除">
+                <span class="material-symbols-outlined">close</span>
+              </button>
+            </div>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: 匯款帳戶 -->
+    <section class="form-section" id="section-bank">
+      <div class="form-section-head">
+        <div class="form-section-num">04</div>
+        <div>
+          <div class="form-section-title">匯款帳戶</div>
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-field">
+          <label class="form-label">銀行 <span class="required">*</span></label>
+          <select class="form-select" name="bank" required>
+            <option value="">請選擇</option>
+            <option>004 臺灣銀行</option>
+            <option>700 中華郵政</option>
+            <option>808 玉山銀行</option>
+            <option>812 台新銀行</option>
+            <option>822 中國信託</option>
+            <option>013 國泰世華</option>
+            <option>017 兆豐銀行</option>
+            <option>other">其他</option>
+          </select>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+        <div class="form-field">
+          <label class="form-label">分行 <span class="required">*</span></label>
+          <input class="form-input" type="text" name="branch" placeholder="例：屏東分行" required>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+        <div class="form-field">
+          <label class="form-label">帳號 <span class="required">*</span></label>
+          <input class="form-input" type="text" name="account" placeholder="僅限數字" inputmode="numeric" required>
+          <span class="form-hint">請填寫申請人本人帳戶</span>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+        <div class="form-field">
+          <label class="form-label">戶名 <span class="required">*</span></label>
+          <input class="form-input" type="text" name="account-name" placeholder="須與申請人姓名一致" required>
+          <span class="form-error">
+            <span class="material-symbols-outlined">error</span>
+            <span></span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: 同意條款 -->
+    <section class="form-section" id="section-consent">
+      <div class="form-section-head">
+        <div class="form-section-num">05</div>
+        <div>
+          <div class="form-section-title">確認送出</div>
+        </div>
+      </div>
+
+      <div class="consent-box">
+        <h4>申請聲明</h4>
+        <p>1. 本人保證上述填寫資料皆為真實，並同意屏東縣政府為審核補助所需，於必要範圍內蒐集、處理、利用本人個人資料，包含姓名、身分證字號、聯絡方式與匯款資訊。</p>
+        <p>2. 本人了解此補助為一次性發放，須符合所有條件方可獲得補助款。若資料不實或不符資格，將依規定追回補助款，並三年內不得再次申請。</p>
+        <p>3. 本人同意所提供之住宿憑證為實際入住屏東縣境內合法登記旅宿，且未同時申請其他政府單位之住宿補助。</p>
+        <p>4. 本方案受個人資料保護法規範，相關個資將於審核完成 5 年後依法銷毀。</p>
+        <p>5. 本方案最終解釋權歸屏東縣政府所有，未盡事宜得另行公告。</p>
+      </div>
+
+      <label class="consent-check">
+        <input type="checkbox" name="consent" required>
+        <span>我已閱讀並同意上述<a href="#">申請聲明</a>與<a href="#">隱私權政策</a>，所提供之資料皆為真實。</span>
+      </label>
+
+      <div class="form-submit">
+        <div class="form-submit-info">送出後 30 個工作天內審核</div>
+        <div style="display:flex; gap:12px;">
+          <button type="button" class="btn btn-ghost">儲存草稿</button>
+          <button type="submit" class="btn btn-primary" data-submit disabled>
+            送出申請
+            <span class="material-symbols-outlined icon-md">arrow_forward</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </form>
+
+  <!-- SUCCESS STATE -->
+  <div class="success-card">
+    <div class="success-icon">
+      <span class="material-symbols-outlined">check_circle</span>
+    </div>
+    <h2>申請已成功送出</h2>
+    <p>我們已收到您的申請，審核結果將於 30 個工作天內以 Email 通知。請保留下方申請案號以利後續查詢。</p>
+    <div class="success-id">案號：<span data-case-id>PT-2026-12345678</span></div>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <a href="index.html" class="btn btn-ghost">返回首頁</a>
+      <a href="lodging.html" class="btn btn-primary">繼續探索旅宿</a>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg class="logo-icon" viewBox="0 0 588 1054" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M 109 75 L 104 80 L 96 117 L 97 147 L 91 170 L 92 204 L 72 255 L 73 296 L 79 308 L 78 327 L 64 354 L 62 384 L 50 418 L 42 425 L 26 424 L 24 430 L 38 437 L 51 438 L 58 451 L 72 453 L 79 463 L 91 466 L 97 472 L 100 485 L 105 491 L 143 508 L 214 557 L 229 572 L 238 590 L 255 606 L 258 614 L 277 635 L 285 664 L 284 682 L 298 694 L 316 725 L 321 762 L 345 830 L 343 846 L 331 853 L 334 877 L 319 908 L 343 954 L 340 990 L 348 995 L 351 1006 L 361 1008 L 374 1005 L 378 982 L 386 975 L 398 975 L 422 986 L 436 987 L 446 997 L 465 1001 L 482 1024 L 491 1029 L 491 1015 L 474 993 L 472 975 L 476 966 L 477 946 L 489 937 L 502 935 L 508 923 L 523 907 L 535 900 L 530 856 L 539 836 L 526 817 L 526 809 L 532 797 L 529 784 L 532 769 L 531 735 L 536 722 L 532 715 L 531 697 L 507 703 L 489 695 L 474 682 L 451 684 L 448 681 L 452 658 L 442 654 L 429 641 L 429 633 L 441 620 L 438 598 L 418 581 L 396 570 L 395 558 L 404 547 L 408 528 L 416 522 L 432 522 L 437 515 L 436 492 L 422 488 L 415 481 L 404 477 L 407 448 L 417 440 L 408 405 L 397 388 L 400 370 L 397 346 L 404 340 L 412 324 L 412 308 L 427 276 L 448 251 L 449 225 L 466 224 L 476 218 L 490 218 L 513 197 L 544 193 L 551 183 L 553 158 L 563 134 L 563 125 L 556 115 L 544 111 L 530 99 L 525 80 L 510 72 L 500 57 L 487 54 L 466 61 L 454 71 L 442 71 L 436 67 L 427 50 L 416 46 L 387 26 L 375 28 L 354 47 L 329 50 L 326 47 L 325 31 L 318 24 L 276 32 L 263 38 L 244 39 L 234 44 L 230 53 L 194 88 L 183 88 L 170 83 L 144 86 L 117 75 Z" fill="currentColor"/></svg>
+          屏東補助旅遊
+        </div>
+        <div class="footer-brand-sub">屏東縣政府觀光發展委辦推廣，邀請大家來屏東慢慢走、慢慢住。</div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">關於</div>
+        <a href="about.html">關於我們</a>
+        <a href="apply.html">補助說明</a>
+        <a href="#">常見問題</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">資源</div>
+        <a href="lodging.html">旅宿指南</a>
+        <a href="news.html">最新消息</a>
+        <a href="#">屏東景點</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">聯絡</div>
+        <a href="#">客服信箱</a>
+        <a href="#">隱私權政策</a>
+        <a href="#">使用條款</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© <span data-year>2026</span> 屏東縣政府</span>
+      <span>主色 #2A483A</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+<script src="js/apply.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,352 @@
+/* ========================================================
+   屏東補助旅遊 — 申請補助（含表單）
+   ======================================================== */
+
+.apply-layout {
+  max-width: calc(var(--container) + 2 * var(--pad-x));
+  margin: 0 auto;
+  padding: 40px var(--pad-x) 80px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+/* ─── PROGRESS SIDEBAR ─── */
+.progress {
+  position: sticky; top: 76px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--rounded-md);
+  padding: 24px;
+  background: var(--canvas);
+}
+.progress-title {
+  font-size: 13px; font-weight: 600;
+  color: var(--ink);
+  text-transform: uppercase; letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+.progress-sub {
+  font-family: 'Inter', 'Noto Serif TC', Georgia, serif;
+  font-style: normal;
+  font-size: 14px; color: var(--muted);
+  margin-bottom: 20px;
+}
+.progress-steps {
+  list-style: none; padding: 0;
+  display: flex; flex-direction: column;
+  position: relative;
+}
+.progress-step {
+  display: flex; gap: 14px;
+  padding: 12px 0;
+  position: relative;
+  cursor: pointer;
+  transition: color 0.15s;
+  color: var(--muted);
+}
+.progress-step:hover { color: var(--ink); }
+.progress-step.active { color: var(--ink); }
+.progress-step.active .progress-bullet {
+  background: var(--primary); color: white; border-color: var(--primary);
+}
+.progress-step.done .progress-bullet {
+  background: var(--primary); color: white; border-color: var(--primary);
+}
+.progress-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 13px; top: 38px; bottom: 4px;
+  width: 1px; background: var(--hairline);
+}
+.progress-step.done:not(:last-child)::after {
+  background: var(--primary);
+}
+.progress-bullet {
+  width: 28px; height: 28px; border-radius: var(--rounded-pill);
+  border: 2px solid var(--hairline);
+  background: var(--canvas); color: var(--muted);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 600;
+  flex-shrink: 0;
+  font-family: 'Inter', 'Noto Serif TC', Georgia, serif;
+  font-style: normal;
+  z-index: 1;
+}
+.progress-bullet .material-symbols-outlined { font-size: 16px; font-style: normal; }
+.progress-step-title { font-size: 14px; font-weight: 600; padding-top: 3px; }
+.progress-step-desc { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+/* ─── FORM ─── */
+.apply-form { }
+.form-section {
+  background: var(--canvas);
+  border: 1px solid var(--hairline);
+  border-radius: var(--rounded-md);
+  padding: 32px;
+  margin-bottom: 20px;
+  scroll-margin-top: 76px;
+}
+.form-section-head {
+  display: flex; align-items: center; gap: 14px;
+  padding-bottom: 20px; margin-bottom: 24px;
+  border-bottom: 1px solid var(--hairline-soft);
+}
+.form-section-num {
+  width: 40px; height: 40px; border-radius: var(--rounded-pill);
+  background: var(--surface-soft);
+  color: var(--primary);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Inter', 'Noto Serif TC', Georgia, serif;
+  font-style: normal;
+  font-size: 20px; font-weight: 600;
+  flex-shrink: 0;
+}
+.form-section-title { font-size: 20px; font-weight: 700; color: var(--ink); letter-spacing: -0.3px; }
+.form-section-sub {
+  font-family: 'Inter', 'Noto Serif TC', Georgia, serif;
+  font-style: normal;
+  font-size: 14px; color: var(--muted); margin-top: 2px;
+}
+
+/* Form grid */
+.form-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.form-row-full { grid-column: 1 / -1; }
+
+.form-field { display: flex; flex-direction: column; gap: 6px; }
+.form-label {
+  font-size: 14px; font-weight: 500; color: var(--ink);
+  display: flex; align-items: center; gap: 4px;
+}
+.form-label .required { color: var(--danger); }
+.form-hint { font-size: 12px; color: var(--muted); }
+.form-input, .form-select, .form-textarea {
+  width: 100%;
+  height: 48px; padding: 0 14px;
+  font-size: 15px; font-family: inherit;
+  color: var(--ink);
+  background: var(--canvas);
+  border: 1px solid var(--hairline);
+  border-radius: var(--rounded-sm);
+  transition: border-color 0.15s;
+}
+.form-textarea {
+  height: auto; padding: 12px 14px; min-height: 120px;
+  resize: vertical; line-height: 1.55;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  outline: none; border-color: var(--ink); border-width: 1.5px;
+}
+.form-input::placeholder, .form-textarea::placeholder {
+  color: var(--muted);
+}
+.form-select {
+  appearance: none;
+  padding-right: 40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%233B4338' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  cursor: pointer;
+}
+.form-field.error .form-input,
+.form-field.error .form-select { border-color: var(--danger); }
+.form-error {
+  font-size: 12px; color: var(--danger);
+  display: none;
+  align-items: center; gap: 4px;
+}
+.form-field.error .form-error { display: inline-flex; }
+.form-field.error .form-error .material-symbols-outlined { font-size: 14px; }
+
+/* File upload */
+.file-upload {
+  position: relative;
+  border: 2px dashed var(--hairline);
+  border-radius: var(--rounded-sm);
+  padding: 28px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.15s;
+  background: var(--surface-soft);
+}
+.file-upload:hover { border-color: var(--primary); background: var(--surface-strong); }
+.file-upload input[type="file"] {
+  position: absolute; inset: 0;
+  opacity: 0; cursor: pointer;
+}
+.file-upload-icon {
+  color: var(--primary); margin-bottom: 8px;
+}
+.file-upload-icon .material-symbols-outlined { font-size: 32px; }
+.file-upload-text {
+  font-size: 14px; color: var(--ink); font-weight: 500;
+  margin-bottom: 4px;
+}
+.file-upload-hint {
+  font-size: 12px; color: var(--muted);
+}
+.file-upload.has-file {
+  border-style: solid; border-color: var(--primary);
+  background: var(--canvas);
+  text-align: left;
+  padding: 16px 20px;
+}
+.file-preview {
+  display: none;
+  align-items: center; gap: 12px;
+}
+.file-upload.has-file .file-preview { display: flex; }
+.file-upload.has-file .file-upload-icon,
+.file-upload.has-file .file-upload-text,
+.file-upload.has-file .file-upload-hint { display: none; }
+.file-preview-icon {
+  width: 40px; height: 40px; border-radius: var(--rounded-sm);
+  background: var(--surface-soft);
+  color: var(--primary);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.file-preview-info { flex: 1; min-width: 0; }
+.file-preview-name {
+  font-size: 14px; font-weight: 500; color: var(--ink);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.file-preview-size { font-size: 12px; color: var(--muted); }
+.file-remove {
+  background: none; border: none; cursor: pointer;
+  color: var(--muted);
+  padding: 4px; border-radius: 4px;
+  display: inline-flex;
+}
+.file-remove:hover { color: var(--danger); background: var(--surface-soft); }
+
+/* Consent / agreement */
+.consent-box {
+  background: var(--surface-soft);
+  border-radius: var(--rounded-sm);
+  padding: 20px;
+  max-height: 200px; overflow-y: auto;
+  margin-bottom: 16px;
+  font-size: 13px; line-height: 1.7;
+  color: var(--body);
+}
+.consent-box h4 {
+  font-size: 14px; font-weight: 600; color: var(--ink);
+  margin-bottom: 8px;
+}
+.consent-box p { margin-bottom: 10px; }
+.consent-check {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.consent-check input[type="checkbox"] {
+  appearance: none;
+  width: 18px; height: 18px;
+  border: 1.5px solid var(--hairline);
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 2px;
+  transition: all 0.15s;
+}
+.consent-check input[type="checkbox"]:checked {
+  background: var(--primary); border-color: var(--primary);
+}
+.consent-check input[type="checkbox"]:checked::after {
+  content: '';
+  position: absolute; left: 5px; top: 1px;
+  width: 5px; height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.consent-check a { color: var(--primary); text-decoration: underline; }
+
+/* Submit area */
+.form-submit {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 16px; padding-top: 24px;
+  border-top: 1px solid var(--hairline-soft);
+}
+.form-submit-info {
+  font-size: 13px; color: var(--muted);
+  font-family: 'Inter', 'Noto Serif TC', Georgia, serif;
+  font-style: normal;
+}
+
+/* Success state */
+.success-card {
+  display: none;
+  background: var(--canvas);
+  border: 1px solid var(--primary);
+  border-radius: var(--rounded-md);
+  padding: 56px 40px;
+  text-align: center;
+}
+.success-card.show { display: block; }
+.success-icon {
+  width: 72px; height: 72px; border-radius: var(--rounded-pill);
+  background: var(--surface-soft);
+  color: var(--primary);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 24px;
+}
+.success-icon .material-symbols-outlined {
+  font-size: 40px;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 40;
+}
+.success-eyebrow {
+  font-family: 'Inter', 'Noto Serif TC', Georgia, serif;
+  font-style: normal;
+  font-size: 18px; color: var(--primary);
+  margin-bottom: 8px;
+}
+.success-card h2 {
+  font-size: 28px; font-weight: 700; color: var(--ink);
+  letter-spacing: -0.3px;
+  margin-bottom: 12px;
+}
+.success-card p {
+  font-size: 15px; color: var(--body); line-height: 1.6;
+  margin-bottom: 24px;
+  max-width: 480px; margin-left: auto; margin-right: auto;
+}
+.success-id {
+  display: inline-block;
+  background: var(--surface-soft);
+  padding: 10px 20px; border-radius: var(--rounded-sm);
+  font-family: 'SF Mono', Menlo, monospace;
+  font-size: 14px; color: var(--ink);
+  margin: 8px 0 24px;
+}
+
+/* ─── MOBILE ─── */
+@media (max-width: 900px) {
+  .apply-layout {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 20px;
+  }
+  .progress {
+    position: static;
+    overflow-x: auto;
+  }
+  .progress-steps {
+    flex-direction: row;
+    gap: 20px;
+  }
+  .progress-step:not(:last-child)::after {
+    left: auto; right: -10px; top: 13px;
+    width: 20px; height: 1px;
+    bottom: auto;
+  }
+  .progress-step-desc { display: none; }
+  .form-grid { grid-template-columns: 1fr; }
+  .form-section { padding: 24px 20px; }
+  .form-submit { flex-direction: column; align-items: stretch; }
+}

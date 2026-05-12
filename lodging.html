@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>旅宿指南｜屏東補助旅遊</title>
+<meta name="description" content="屏東合法民宿、合法旅館與金鑰獎友善旅宿總覽，可依類別、地區、價格、設施篩選。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/lodging.css">
+</head>
+<body>
+
+<!-- TOP NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-icon" viewBox="0 0 588 1054" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M 109 75 L 104 80 L 96 117 L 97 147 L 91 170 L 92 204 L 72 255 L 73 296 L 79 308 L 78 327 L 64 354 L 62 384 L 50 418 L 42 425 L 26 424 L 24 430 L 38 437 L 51 438 L 58 451 L 72 453 L 79 463 L 91 466 L 97 472 L 100 485 L 105 491 L 143 508 L 214 557 L 229 572 L 238 590 L 255 606 L 258 614 L 277 635 L 285 664 L 284 682 L 298 694 L 316 725 L 321 762 L 345 830 L 343 846 L 331 853 L 334 877 L 319 908 L 343 954 L 340 990 L 348 995 L 351 1006 L 361 1008 L 374 1005 L 378 982 L 386 975 L 398 975 L 422 986 L 436 987 L 446 997 L 465 1001 L 482 1024 L 491 1029 L 491 1015 L 474 993 L 472 975 L 476 966 L 477 946 L 489 937 L 502 935 L 508 923 L 523 907 L 535 900 L 530 856 L 539 836 L 526 817 L 526 809 L 532 797 L 529 784 L 532 769 L 531 735 L 536 722 L 532 715 L 531 697 L 507 703 L 489 695 L 474 682 L 451 684 L 448 681 L 452 658 L 442 654 L 429 641 L 429 633 L 441 620 L 438 598 L 418 581 L 396 570 L 395 558 L 404 547 L 408 528 L 416 522 L 432 522 L 437 515 L 436 492 L 422 488 L 415 481 L 404 477 L 407 448 L 417 440 L 408 405 L 397 388 L 400 370 L 397 346 L 404 340 L 412 324 L 412 308 L 427 276 L 448 251 L 449 225 L 466 224 L 476 218 L 490 218 L 513 197 L 544 193 L 551 183 L 553 158 L 563 134 L 563 125 L 556 115 L 544 111 L 530 99 L 525 80 L 510 72 L 500 57 L 487 54 L 466 61 L 454 71 L 442 71 L 436 67 L 427 50 L 416 46 L 387 26 L 375 28 L 354 47 L 329 50 L 326 47 L 325 31 L 318 24 L 276 32 L 263 38 L 244 39 L 234 44 L 230 53 L 194 88 L 183 88 L 170 83 L 144 86 L 117 75 Z" fill="currentColor"/></svg>
+      <span class="logo-text">屏東補助旅遊</span>
+    </a>
+    <div class="nav-tabs">
+      <a href="index.html" class="nav-tab">首頁</a>
+      <a href="about.html" class="nav-tab">關於我們</a>
+      <a href="news.html" class="nav-tab">最新消息</a>
+      <a href="lodging.html" class="nav-tab active">旅宿指南</a>
+    </div>
+    <div class="nav-right">
+      <a href="apply.html" class="nav-link">申請表單</a>
+      <button class="nav-lang" aria-label="切換語言">
+        <span class="material-symbols-outlined flag">language</span>
+        <span>中文</span>
+        <span class="material-symbols-outlined caret">expand_more</span>
+      </button>
+      <button class="nav-mobile-trigger" aria-label="開啟選單" aria-expanded="false">
+        <span class="material-symbols-outlined icon-lg">menu</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <div class="page-header-inner">
+    <nav class="crumb">
+      <a href="index.html">首頁</a>
+      <span class="material-symbols-outlined">chevron_right</span>
+      <span>旅宿指南</span>
+    </nav>
+    <div class="page-h1-row">
+      <h1 class="page-h1">挑你喜歡的住法。</h1>
+    </div>
+    <p class="page-header-sub">320+ 家合作旅宿，依類別、地區、設施篩選，找到最適合你這趟旅程的選擇。</p>
+  </div>
+</header>
+
+<!-- LODGING PAGE -->
+<div class="lodging-page">
+
+  <!-- RESULTS HEAD (count · filter chips · sort) -->
+  <div class="results-head">
+    <div class="results-count">共 <b data-results-count>12</b> 家旅宿</div>
+    <form class="lodging-filter">
+      <label class="filter-opt">
+        <input type="checkbox" name="type" value="bnb">
+        <span>合法民宿</span>
+        <span class="filter-opt-count">5</span>
+      </label>
+      <label class="filter-opt">
+        <input type="checkbox" name="type" value="hotel">
+        <span>合法旅館</span>
+        <span class="filter-opt-count">4</span>
+      </label>
+      <label class="filter-opt">
+        <input type="checkbox" name="type" value="key">
+        <span>金鑰獎友善旅宿</span>
+        <span class="filter-opt-count">3</span>
+      </label>
+      <button class="filter-clear" type="button">清除</button>
+    </form>
+    <div class="results-sort">
+      <select class="sort-select" aria-label="排序">
+        <option value="recommended">推薦排序</option>
+        <option value="price-asc">價格：低至高</option>
+        <option value="price-desc">價格：高至低</option>
+        <option value="name">名稱排序</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- RESULTS TABLE -->
+  <div class="results-table-wrap">
+    <table class="lodging-table">
+      <thead>
+        <tr>
+          <th>編號</th>
+          <th>旅宿名稱</th>
+          <th>類別</th>
+          <th>所在地區</th>
+          <th>設施</th>
+          <th class="th-right">補助後價</th>
+          <th class="th-right"></th>
+        </tr>
+      </thead>
+      <tbody class="results-grid">
+        <tr data-type="bnb" data-area="kenting" data-price="1800" data-amenities="parking breakfast" data-name="海芋民宿">
+          <td class="td-num">001</td>
+          <td class="td-name">海芋民宿</td>
+          <td><span class="td-type-badge"><span class="material-symbols-outlined">verified</span>民宿</span></td>
+          <td class="td-area">墾丁</td>
+          <td class="td-amenities">
+            <span class="amenity"><span class="material-symbols-outlined">local_parking</span>停車</span>
+            <span class="amenity"><span class="material-symbols-outlined">restaurant</span>早餐</span>
+          </td>
+          <td class="td-price">
+            <div class="lodging-original">NT$ 2,600</div>
+            <div class="lodging-final">NT$ 1,800<small>／晚</small></div>
+          </td>
+          <td class="td-action"><a href="#">查看 →</a></td>
+        </tr>
+        <tr data-type="bnb" data-area="hengchun" data-price="2100" data-amenities="parking breakfast kids" data-name="沐光居">
+          <td class="td-num">002</td>
+          <td class="td-name">沐光居</td>
+          <td><span class="td-type-badge"><span class="material-symbols-outlined">verified</span>民宿</span></td>
+          <td class="td-area">恆春</td>
+          <td class="td-amenities">
+            <span class="amenity"><span class="material-symbols-outlined">local_parking</span>停車</span>
+            <span class="amenity"><span class="material-symbols-outlined">restaurant</span>早餐</span>
+            <span class="amenity"><span class="material-symbols-outlined">child_friendly</span>親子</span>
+          </td>
+          <td class="td-price">
+            <div class="lodging-original">NT$ 2,900</div>
+            <div class="lodging-final">NT$ 2,100<small>／晚</small></div>
+          </td>
+          <td class="td-action"><a href="#">查看 →</a></td>
+        </tr>
+        <tr data-type="bnb" data-area="liuqiu" data-price="1600" data-amenities="breakfast pets" data-name="海龜民宿">
+          <td class="td-num">003</td>
+          <td class="td-name">海龜民宿</td>
+          <td><span class="td-type-badge"><span class="material-symbols-outlined">verified</span>民宿</span></td>
+          <td class="td-area">小琉球</td>
+          <td class="td-amenities">
+            <span class="amenity"><span class="material-symbols-outlined">restaurant</span>早餐</span>
+            <span class="amenity"><span class="material-symbols-outlined">pets</span>寵物</span>
+          </td>
+          <td class="td-price">
+            <div class="lodging-original">NT$ 2,400</div>
+            <div class="lodging-final">NT$ 1,600<small>／晚</small></div>
+          </td>
+          <td class="td-action"><a href="#">查看 →</a></td>
+        </tr>
+        <tr data-type="hotel" data-area="hengchun" data-price="2400" data-amenities="parking breakfast kids" data-name="半島旅店">
+          <td class="td-num">004</td>
+          <td class="td-name">半島旅店</td>
+          <td><span class="td-type-badge"><span class="material-symbols-outlined">verified</span>旅館</span></td>
+          <td class="td-area">恆春</td>
+          <td class="td-amenities">
+            <span class="amenity"><span class="material-symbols-outlined">local_parking</span>停車</span>
+            <span class="amenity"><span class="material-symbols-outlined">restaurant</span>早餐</span>
+            <span class="amenity"><span class="material-symbols-outlined">child_friendly</span>親子</span>
+          </td>
+          <td class="td-price">
+            <div class="lodging-original">NT$ 3,600</div>
+            <div class="lodging-final">NT$ 2,400<small>／晚</small></div>
+          </td>
+          <td class="td-action"><a href="#">查看 →</a></td>
+        </tr>
+        <tr data-type="hotel" data-area="donggang" data-price="2200" data-amenities="parking breakfast" data-name="港都飯店">
+          <td class="td-num">005</td>
+          <td class="td-name">港都飯店</td>
+          <td><span class="td-type-badge"><span class="material-symbols-outlined">verified</span>旅館</span></td>
+          <td class="td-area">東港</td>
+          <td class="td-amenities">
+            <span class="amenity"><span class="material-symbols-outlined">local_parking</span>停車</span>
+            <span class="amenity"><span class="material-symbols-outlined">restaurant</span>早餐</span>
+          </td>
+          <td class="td-price">
+            <div class="lodging-original">NT$ 3,400</div>
+            <div class="lodging-final">NT$ 2,200<small>／晚</small></div>
+          </td>
+          <td class="td-action"><a href="#">查看 →</a></td>
+        </tr>
+        <tr data-type="hotel" data-area="kenting" data-price="3500" data-amenities="parking breakfast kids" data-name="春浪渡假村">
+          <td class="td-num">006</td>
+          <td class="td-name">春浪渡假村</td>
+          <td><span class="td-type-badge"><span class="material-symbols-outlined">verified</span>旅館</span></td>
+          <td class="td-area">墾丁</td>
+          <td class="td-amenities">
+            <span class="amenity"><span class="material-symbols-outlined">local_parking</span>停車</span>
+            <span class="amenity"><span class="material-symbols-outlined">restaurant</span>早餐</span>
+            <span class="amenity"><span class="material-symbols-outlined">child_friendly</span>親子</span>
+          </td>
+          <td class="td-price">
+            <div class="lodging-original">NT$ 4,800</div>
+            <div class="lodging-final">NT$ 3,500<small>／晚</small></div>
+          </td>
+          <td class="td-action"><a href="#">查看 →</a></td>
+        </tr>
+        <tr data-type="key" data-area="kenting" data-price="3200" data-amenities="parking breakfast kids accessible" data-name="凱亞渡假飯店">
+          <td class="td-num">007</td>
+          <td class="td-name">凱亞渡假飯店</td>
+          <td><span class="td-type-badge"><span class="material-symbols-outlined">workspace_premium</span>金鑰獎</span></td>
+          <td class="td-area">墾丁</td>
+          <td class="td-amenities">
+            <span class="amenity"><span class="material-symbols-outlined">local_parking</span>停車</span>
+            <span class="amenity"><span class="material-symbols-outlined">restaurant</span>早餐</span>
+            <span class="amenity"><span class="material-symbols-outlined">accessible</span>無障礙</span>
+          </td>
+          <td class="td-price">
+            <div class="lodging-original">NT$ 4,700</div>
+            <div class="lodging-final">NT$ 3,200<small>／晚</small></div>
+          </td>
+          <td class="td-action"><a href="#">查看 →</a></td>
+        </tr>
+        <tr data-type="key" data-area="kenting" data-price="4200" data-amenities="parking breakfast accessible eco" data-name="福灣酒店">
+          <td class="td-num">008</td>
+          <td class="td-name">福灣酒店</td>
+          <td><span class="td-type-badge"><span class="material-symbols-outlined">workspace_premium</span>金鑰獎</span></td>
+          <td class="td-area">墾丁</td>
+          <td class="td-amenities">
+            <span class="amenity"><span class="material-symbols-outlined">local_parking</span>停車</span>
+            <span class="amenity"><span class="material-symbols-outlined">accessible</span>無障礙</span>
+            <span class="amenity"><span class="material-symbols-outlined">eco</span>永續</span>
+          </td>
+          <td class="td-price">
+            <div class="lodging-original">NT$ 5,700</div>
+            <div class="lodging-final">NT$ 4,200<small>／晚</small></div>
+          </td>
+          <td class="td-action"><a href="#">查看 →</a></td>
+        </tr>
+        <tr data-type="bnb" data-area="wutai" data-price="2800" data-amenities="breakfast accessible" data-name="雲海部落民宿">
+          <td class="td-num">009</td>
+          <td class="td-name">雲海部落民宿</td>
+          <td><span class="td-type-badge"><span class="material-symbols-outlined">verified</span>民宿</span></td>
+          <td class="td-area">霧台</td>
+          <td class="td-amenities">
+            <span class="amenity"><span class="material-symbols-outlined">restaurant</span>早餐</span>
+            <span class="amenity"><span class="material-symbols-outlined">accessible</span>無障礙</span>
+          </td>
+          <td class="td-price">
+            <div class="lodging-original">NT$ 3,800</div>
+            <div class="lodging-final">NT$ 2,800<small>／晚</small></div>
+          </td>
+          <td class="td-action"><a href="#">查看 →</a></td>
+        </tr>
+        <tr data-type="bnb" data-area="mudan" data-price="1900" data-amenities="breakfast pets" data-name="牡丹野營山屋">
+          <td class="td-num">010</td>
+          <td class="td-name">牡丹野營山屋</td>
+          <td><span class="td-type-badge"><span class="material-symbols-outlined">verified</span>民宿</span></td>
+          <td class="td-area">牡丹</td>
+          <td class="td-amenities">
+            <span class="amenity"><span class="material-symbols-outlined">restaurant</span>早餐</span>
+            <span class="amenity"><span class="material-symbols-outlined">pets</span>寵物</span>
+          </td>
+          <td class="td-price">
+            <div class="lodging-original">NT$ 2,700</div>
+            <div class="lodging-final">NT$ 1,900<small>／晚</small></div>
+          </td>
+          <td class="td-action"><a href="#">查看 →</a></td>
+        </tr>
+        <tr data-type="hotel" data-area="hengchun" data-price="2600" data-amenities="parking breakfast" data-name="恆春古城旅館">
+          <td class="td-num">011</td>
+          <td class="td-name">恆春古城旅館</td>
+          <td><span class="td-type-badge"><span class="material-symbols-outlined">verified</span>旅館</span></td>
+          <td class="td-area">恆春</td>
+          <td class="td-amenities">
+            <span class="amenity"><span class="material-symbols-outlined">local_parking</span>停車</span>
+            <span class="amenity"><span class="material-symbols-outlined">restaurant</span>早餐</span>
+          </td>
+          <td class="td-price">
+            <div class="lodging-original">NT$ 3,800</div>
+            <div class="lodging-final">NT$ 2,600<small>／晚</small></div>
+          </td>
+          <td class="td-action"><a href="#">查看 →</a></td>
+        </tr>
+        <tr data-type="key" data-area="liuqiu" data-price="2900" data-amenities="breakfast accessible eco" data-name="友善小琉球民宿">
+          <td class="td-num">012</td>
+          <td class="td-name">友善小琉球民宿</td>
+          <td><span class="td-type-badge"><span class="material-symbols-outlined">workspace_premium</span>金鑰獎</span></td>
+          <td class="td-area">小琉球</td>
+          <td class="td-amenities">
+            <span class="amenity"><span class="material-symbols-outlined">restaurant</span>早餐</span>
+            <span class="amenity"><span class="material-symbols-outlined">accessible</span>無障礙</span>
+            <span class="amenity"><span class="material-symbols-outlined">eco</span>永續</span>
+          </td>
+          <td class="td-price">
+            <div class="lodging-original">NT$ 4,100</div>
+            <div class="lodging-final">NT$ 2,900<small>／晚</small></div>
+          </td>
+          <td class="td-action"><a href="#">查看 →</a></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="results-empty" style="display:none;">
+      <div><span class="material-symbols-outlined">search_off</span></div>
+      <div>沒有符合條件的旅宿</div>
+      <div style="font-size:13px;margin-top:4px;">試著放寬篩選條件</div>
+    </div>
+  </div>
+
+  <nav class="pagination" aria-label="分頁">
+    <button class="page-btn" disabled aria-label="上一頁">
+      <span class="material-symbols-outlined">chevron_left</span>
+    </button>
+    <button class="page-btn active">1</button>
+    <button class="page-btn">2</button>
+    <button class="page-btn">3</button>
+    <button class="page-btn">⋯</button>
+    <button class="page-btn">26</button>
+    <button class="page-btn" aria-label="下一頁">
+      <span class="material-symbols-outlined">chevron_right</span>
+    </button>
+  </nav>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg class="logo-icon" viewBox="0 0 588 1054" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M 109 75 L 104 80 L 96 117 L 97 147 L 91 170 L 92 204 L 72 255 L 73 296 L 79 308 L 78 327 L 64 354 L 62 384 L 50 418 L 42 425 L 26 424 L 24 430 L 38 437 L 51 438 L 58 451 L 72 453 L 79 463 L 91 466 L 97 472 L 100 485 L 105 491 L 143 508 L 214 557 L 229 572 L 238 590 L 255 606 L 258 614 L 277 635 L 285 664 L 284 682 L 298 694 L 316 725 L 321 762 L 345 830 L 343 846 L 331 853 L 334 877 L 319 908 L 343 954 L 340 990 L 348 995 L 351 1006 L 361 1008 L 374 1005 L 378 982 L 386 975 L 398 975 L 422 986 L 436 987 L 446 997 L 465 1001 L 482 1024 L 491 1029 L 491 1015 L 474 993 L 472 975 L 476 966 L 477 946 L 489 937 L 502 935 L 508 923 L 523 907 L 535 900 L 530 856 L 539 836 L 526 817 L 526 809 L 532 797 L 529 784 L 532 769 L 531 735 L 536 722 L 532 715 L 531 697 L 507 703 L 489 695 L 474 682 L 451 684 L 448 681 L 452 658 L 442 654 L 429 641 L 429 633 L 441 620 L 438 598 L 418 581 L 396 570 L 395 558 L 404 547 L 408 528 L 416 522 L 432 522 L 437 515 L 436 492 L 422 488 L 415 481 L 404 477 L 407 448 L 417 440 L 408 405 L 397 388 L 400 370 L 397 346 L 404 340 L 412 324 L 412 308 L 427 276 L 448 251 L 449 225 L 466 224 L 476 218 L 490 218 L 513 197 L 544 193 L 551 183 L 553 158 L 563 134 L 563 125 L 556 115 L 544 111 L 530 99 L 525 80 L 510 72 L 500 57 L 487 54 L 466 61 L 454 71 L 442 71 L 436 67 L 427 50 L 416 46 L 387 26 L 375 28 L 354 47 L 329 50 L 326 47 L 325 31 L 318 24 L 276 32 L 263 38 L 244 39 L 234 44 L 230 53 L 194 88 L 183 88 L 170 83 L 144 86 L 117 75 Z" fill="currentColor"/></svg>
+          屏東補助旅遊
+        </div>
+        <div class="footer-brand-sub">屏東縣政府觀光發展委辦推廣，邀請大家來屏東慢慢走、慢慢住。</div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">關於</div>
+        <a href="about.html">關於我們</a>
+        <a href="apply.html">補助說明</a>
+        <a href="#">常見問題</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">資源</div>
+        <a href="lodging.html">旅宿指南</a>
+        <a href="news.html">最新消息</a>
+        <a href="#">屏東景點</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">聯絡</div>
+        <a href="#">客服信箱</a>
+        <a href="#">隱私權政策</a>
+        <a href="#">使用條款</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© <span data-year>2026</span> 屏東縣政府</span>
+      <span>主色 #2A483A</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+<script src="js/lodging.js" defer></script>
+</body>
+</html>

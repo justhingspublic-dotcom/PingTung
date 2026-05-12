@@ -1,0 +1,154 @@
+/* ========================================================
+   屏東補助旅遊 — 最新消息
+   ======================================================== */
+
+/* ─── FILTER BAR ─── */
+.news-toolbar {
+  max-width: calc(var(--container) + 2 * var(--pad-x));
+  margin: 32px auto 0;
+  padding: 0 var(--pad-x);
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 24px; flex-wrap: wrap;
+}
+.news-tabs {
+  display: flex; gap: 8px; flex-wrap: wrap;
+}
+.news-tab {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 38px; padding: 0 16px;
+  font-size: 14px; font-weight: 500;
+  border-radius: var(--rounded-pill);
+  border: 1px solid var(--hairline);
+  background: var(--canvas);
+  color: var(--body);
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: inherit;
+}
+.news-tab:hover { border-color: var(--ink); color: var(--ink); }
+.news-tab.active {
+  background: var(--ink); color: white; border-color: var(--ink);
+}
+.news-tab .material-symbols-outlined {
+  font-size: 16px;
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 20;
+}
+.news-count {
+  font-size: 14px; color: var(--muted);
+  font-family: 'Inter', 'Noto Serif TC', Georgia, serif;
+  font-style: normal;
+}
+.news-count b { color: var(--ink); font-weight: 600; font-style: normal; font-family: 'Inter', 'Noto Sans TC', sans-serif; }
+
+/* ─── FEATURED ARTICLE ─── */
+.news-featured {
+  max-width: calc(var(--container) + 2 * var(--pad-x));
+  margin: 40px auto 0;
+  padding: 0 var(--pad-x);
+}
+.news-featured-card {
+  display: grid; grid-template-columns: 1.4fr 1fr;
+  gap: 32px; align-items: center;
+  border: 1px solid var(--hairline);
+  border-radius: var(--rounded-md);
+  overflow: hidden;
+  background: var(--canvas);
+  transition: border-color 0.15s;
+}
+.news-featured-card:hover { border-color: var(--primary); }
+.news-featured-photo {
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  background: var(--surface-strong);
+}
+.news-featured-photo img { width: 100%; height: 100%; object-fit: cover; }
+.news-featured-body {
+  padding: 0 40px 0 0;
+}
+.news-featured-eyebrow {
+  font-family: 'Inter', 'Noto Serif TC', Georgia, serif;
+  font-style: normal;
+  font-size: 18px;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+.news-featured-cat {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 12px; font-weight: 600;
+  color: var(--primary); letter-spacing: 0.5px; text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.news-featured-cat .material-symbols-outlined {
+  font-size: 16px;
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 20;
+}
+.news-featured-title {
+  font-size: 32px; font-weight: 700;
+  letter-spacing: -0.5px; line-height: 1.2;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+.news-featured-excerpt {
+  font-size: 15px; line-height: 1.7;
+  color: var(--body);
+  margin-bottom: 20px;
+}
+.news-featured-meta {
+  display: flex; align-items: center; gap: 16px;
+  font-size: 13px; color: var(--muted);
+}
+.news-featured-meta .material-symbols-outlined { font-size: 16px; margin-right: 4px; }
+
+/* ─── NEWS GRID (full) ─── */
+.news-list {
+  max-width: calc(var(--container) + 2 * var(--pad-x));
+  margin: 0 auto;
+  padding: 48px var(--pad-x) 80px;
+}
+.news-list-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.news-empty {
+  grid-column: 1 / -1;
+  text-align: center; padding: 80px 0;
+  color: var(--muted);
+}
+.news-empty .material-symbols-outlined {
+  font-size: 48px; color: var(--hairline);
+  margin-bottom: 16px;
+}
+
+/* ─── PAGINATION ─── */
+.pagination {
+  display: flex; justify-content: center; align-items: center;
+  gap: 6px; margin-top: 48px;
+}
+.page-btn {
+  min-width: 40px; height: 40px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--rounded-sm);
+  background: var(--canvas);
+  color: var(--body);
+  font-size: 14px; font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 0 8px;
+}
+.page-btn:hover { border-color: var(--ink); color: var(--ink); }
+.page-btn.active {
+  background: var(--ink); color: white; border-color: var(--ink);
+}
+.page-btn:disabled {
+  opacity: 0.4; cursor: not-allowed;
+}
+.page-btn .material-symbols-outlined { font-size: 18px; }
+
+@media (max-width: 900px) {
+  .news-toolbar { padding: 0 20px; }
+  .news-featured-card { grid-template-columns: 1fr; }
+  .news-featured-body { padding: 0 24px 24px; }
+  .news-featured-title { font-size: 24px; }
+  .news-list-grid { grid-template-columns: 1fr; }
+}

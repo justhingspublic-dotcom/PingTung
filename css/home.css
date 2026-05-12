@@ -1,0 +1,171 @@
+/* ========================================================
+   屏東補助旅遊 — 首頁專屬樣式
+   ======================================================== */
+
+/* ─── HERO (full-bleed carousel) ─── */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 88vh; min-height: 620px;
+  overflow: hidden;
+  margin: 0;
+}
+.hero-slides {
+  position: absolute; inset: 0;
+}
+.hero-slide {
+  position: absolute; inset: 0;
+  background-size: cover; background-position: center;
+  opacity: 0;
+  transition: opacity 1.6s ease-in-out;
+}
+.hero-slide.active { opacity: 1; }
+.hero-overlay {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(180deg,
+      rgba(0,0,0,0.55) 0%,
+      rgba(0,0,0,0.25) 35%,
+      rgba(0,0,0,0.55) 75%,
+      rgba(0,0,0,0.85) 100%
+    );
+  pointer-events: none;
+}
+.hero-content {
+  position: absolute; bottom: 80px; left: 0; right: 0;
+  padding: 0 var(--pad-x);
+  z-index: 5;
+}
+.hero-content-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  color: white;
+}
+.hero-content-inner > div {
+  max-width: 720px;
+}
+.hero-eyebrow {
+  font-family: 'Inter', 'Noto Serif TC', Georgia, serif;
+  font-style: normal;
+  font-size: 24px; font-weight: 500;
+  color: rgba(255,255,255,0.92);
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+}
+.hero-title {
+  font-size: 64px; font-weight: 700; line-height: 1.05;
+  margin-bottom: 18px;
+  letter-spacing: -1.2px;
+  text-shadow: 0 2px 24px rgba(0,0,0,0.6), 0 1px 4px rgba(0,0,0,0.5);
+}
+.hero-sub {
+  font-size: 18px; font-weight: 400; line-height: 1.6;
+  margin-bottom: 32px;
+  max-width: 56ch;
+  text-shadow: 0 1px 10px rgba(0,0,0,0.7), 0 1px 3px rgba(0,0,0,0.5);
+}
+.hero-eyebrow {
+  text-shadow: 0 1px 8px rgba(0,0,0,0.5);
+}
+.hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* Carousel dots indicator */
+.hero-dots {
+  position: absolute;
+  bottom: 32px; left: 0; right: 0;
+  padding: 0 var(--pad-x);
+  z-index: 6;
+  pointer-events: none;
+}
+.hero-dots-inner {
+  max-width: var(--container); margin: 0 auto;
+  display: flex; justify-content: flex-end;
+  gap: 8px;
+  pointer-events: auto;
+}
+.hero-dot {
+  width: 32px; height: 3px;
+  background: rgba(255,255,255,0.4);
+  border: none; padding: 0; cursor: pointer;
+  border-radius: 2px;
+  transition: background 0.3s, width 0.3s;
+}
+.hero-dot:hover { background: rgba(255,255,255,0.7); }
+.hero-dot.active { background: white; width: 56px; }
+
+/* ─── QUICK STATS ─── */
+.stats {
+  max-width: calc(var(--container) + 2 * var(--pad-x)); margin: 48px auto 0; padding: 0 var(--pad-x);
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.stat-card {
+  border: 1px solid var(--hairline); border-radius: var(--rounded-md);
+  padding: 24px; background: var(--surface);
+  transition: border-color 0.15s;
+}
+.stat-card:hover { border-color: var(--primary); }
+.stat-icon {
+  width: 44px; height: 44px; border-radius: var(--rounded-pill);
+  background: var(--surface-soft);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--primary);
+  margin-bottom: 16px;
+}
+.stat-label { font-size: 14px; color: var(--muted); margin-bottom: 4px; }
+.stat-value { font-size: 20px; font-weight: 600; color: var(--ink); letter-spacing: -0.2px; }
+
+/* ─── LODGING GRID (home preview) ─── */
+.lodging-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+}
+
+/* ─── DESTINATIONS ─── */
+.dest-band {
+  padding: 64px 0;
+  border-top: 1px solid var(--hairline-soft);
+  border-bottom: 1px solid var(--hairline-soft);
+}
+.dest-head-wrap {
+  max-width: calc(var(--container) + 2 * var(--pad-x)); margin: 0 auto 32px; padding: 0 var(--pad-x);
+}
+.dest-grid {
+  max-width: calc(var(--container) + 2 * var(--pad-x)); margin: 0 auto; padding: 0 var(--pad-x);
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px;
+}
+.dest-card { text-align: left; cursor: pointer; display: block; }
+.dest-photo {
+  aspect-ratio: 1/1; border-radius: var(--rounded-md); overflow: hidden;
+  background: var(--surface-strong);
+  margin-bottom: 12px;
+}
+.dest-photo img { width: 100%; height: 100%; object-fit: cover; }
+.dest-title { font-size: 16px; font-weight: 600; color: var(--ink); }
+.dest-sub {
+  font-family: 'Inter', 'Noto Serif TC', Georgia, serif;
+  font-style: normal;
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* ─── NEWS GRID (home preview) ─── */
+.news-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  .hero { height: 92vh; min-height: 540px; }
+  .hero-content { bottom: 64px; }
+  .hero-title { font-size: 36px; letter-spacing: -0.5px; }
+  .hero-eyebrow { font-size: 18px; }
+  .hero-sub { font-size: 15px; }
+  .hero-dots { bottom: 24px; }
+  .hero-dot { width: 24px; }
+  .hero-dot.active { width: 40px; }
+
+  .stats { grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 24px; }
+  .lodging-grid, .news-grid { grid-template-columns: 1fr; }
+  .dest-grid { grid-template-columns: repeat(2, 1fr); }
+}
