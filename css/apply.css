@@ -5,7 +5,7 @@
 .apply-layout {
   max-width: calc(var(--container) + 2 * var(--pad-x));
   margin: 0 auto;
-  padding: 40px var(--pad-x) 80px;
+  padding: 32px var(--pad-x) 56px;
   display: grid;
   grid-template-columns: 280px 1fr;
   gap: 48px;

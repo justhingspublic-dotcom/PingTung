@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>屏東補助旅遊｜首頁</title>
 <meta name="description" content="2026 屏東國旅住宿補助方案，每人最高補助 NT$ 1,500，合法民宿、合法旅館、金鑰獎友善旅宿皆可使用。">
+<link rel="icon" type="image/svg+xml" href="assets/img/pingtung_map.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
@@ -49,12 +50,15 @@
     <div class="hero-slide" style="background-image: url('https://picsum.photos/seed/pt-hero-mountain/1920/1080');"></div>
     <div class="hero-slide" style="background-image: url('https://picsum.photos/seed/pt-hero-village/1920/1080');"></div>
   </div>
-  <div class="hero-overlay"></div>
+  <div class="hero-blur-top"></div>
+  <div class="hero-blur-bottom"></div>
   <div class="hero-content">
     <div class="hero-content-inner">
-      <div>
-        <h1 class="hero-title">屏東。讓我們出發。</h1>
-        <p class="hero-sub">2026 國旅住宿補助方案開放申請中，每人每房最高補助新台幣 1,500 元，合法民宿、合法旅館與金鑰獎友善旅宿皆可使用。</p>
+      <div class="hero-row">
+        <div class="hero-text">
+          <h1 class="hero-title">屏東，讓我們出發！</h1>
+          <p class="hero-sub">2026 國旅住宿補助方案開放申請中，每人每房最高補助新台幣 1,500 元，合法民宿、合法旅館與金鑰獎友善旅宿皆可使用。</p>
+        </div>
         <div class="hero-ctas">
           <a href="apply.html" class="btn btn-secondary">
             立即申請補助
@@ -123,52 +127,31 @@
     <a href="lodging.html?type=bnb" class="lodging-card">
       <div class="lodging-photo">
         <img src="https://picsum.photos/seed/pt-bnb/600/600" alt="合法民宿">
-        <span class="lodging-badge">
-          <span class="material-symbols-outlined">verified</span>
-          合法登記
-        </span>
-        <button class="lodging-heart" aria-label="加入收藏">
-          <span class="material-symbols-outlined">favorite</span>
-        </button>
-      </div>
-      <div class="lodging-meta">
-        <div class="lodging-name">合法民宿</div>
-        <div class="lodging-sub">在地溫度、家庭氛圍、靠近自然</div>
-        <div class="lodging-price">補助後 <b>NT$ 1,800</b> 起／晚</div>
+        <div class="lodging-caption">
+          <div class="lodging-name">合法民宿</div>
+          <div class="lodging-sub">在地溫度、家庭氛圍、靠近自然</div>
+          <div class="lodging-price">補助後 <b>NT$ 1,800</b> 起／晚</div>
+        </div>
       </div>
     </a>
     <a href="lodging.html?type=hotel" class="lodging-card">
       <div class="lodging-photo">
         <img src="https://picsum.photos/seed/pt-hotel/600/600" alt="合法旅館">
-        <span class="lodging-badge">
-          <span class="material-symbols-outlined">verified</span>
-          合法登記
-        </span>
-        <button class="lodging-heart" aria-label="加入收藏">
-          <span class="material-symbols-outlined">favorite</span>
-        </button>
-      </div>
-      <div class="lodging-meta">
-        <div class="lodging-name">合法旅館</div>
-        <div class="lodging-sub">完善設施、商務便利、城區聚集</div>
-        <div class="lodging-price">補助後 <b>NT$ 2,400</b> 起／晚</div>
+        <div class="lodging-caption">
+          <div class="lodging-name">合法旅館</div>
+          <div class="lodging-sub">完善設施、商務便利、城區聚集</div>
+          <div class="lodging-price">補助後 <b>NT$ 2,400</b> 起／晚</div>
+        </div>
       </div>
     </a>
     <a href="lodging.html?type=key" class="lodging-card">
       <div class="lodging-photo">
         <img src="https://picsum.photos/seed/pt-key/600/600" alt="金鑰獎友善旅宿">
-        <span class="lodging-badge">
-          <span class="material-symbols-outlined">workspace_premium</span>
-          金鑰獎
-        </span>
-        <button class="lodging-heart" aria-label="加入收藏">
-          <span class="material-symbols-outlined">favorite</span>
-        </button>
-      </div>
-      <div class="lodging-meta">
-        <div class="lodging-name">金鑰獎友善旅宿</div>
-        <div class="lodging-sub">交通部觀光署認證、無障礙友善服務</div>
-        <div class="lodging-price">補助後 <b>NT$ 3,200</b> 起／晚</div>
+        <div class="lodging-caption">
+          <div class="lodging-name">金鑰獎友善旅宿</div>
+          <div class="lodging-sub">交通部觀光署認證、無障礙友善服務</div>
+          <div class="lodging-price">補助後 <b>NT$ 3,200</b> 起／晚</div>
+        </div>
       </div>
     </a>
   </div>

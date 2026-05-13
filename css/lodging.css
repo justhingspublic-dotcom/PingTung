@@ -5,7 +5,7 @@
 .lodging-page {
   max-width: calc(var(--container) + 2 * var(--pad-x));
   margin: 0 auto;
-  padding: 24px var(--pad-x) 80px;
+  padding: 24px var(--pad-x) 56px;
 }
 
 /* ─── INLINE FILTER (inside results-head) ─── */
@@ -259,7 +259,7 @@
 
 /* ─── MOBILE ─── */
 @media (max-width: 900px) {
-  .lodging-page { padding: 16px 20px 60px; }
+  .lodging-page { padding: 16px 20px 40px; }
   .results-table-wrap { overflow-x: auto; }
   .lodging-table { min-width: 720px; }
   .lodging-table th, .lodging-table td { padding: 12px 14px; }

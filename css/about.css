@@ -2,45 +2,62 @@
    屏東補助旅遊 — 關於我們
    ======================================================== */
 
-/* ─── STORY (2-column with image) ─── */
-.story {
-  display: grid; grid-template-columns: 1fr 0.8fr;
-  gap: 64px; align-items: center;
+/* ─── ABOUT INTRO (merged page-header + story, single hero) ─── */
+.about-intro-wrap {
+  padding-bottom: 48px;
 }
-.story-eyebrow {
-  font-family: 'Inter', 'Noto Serif TC', Georgia, serif;
-  font-style: normal;
+.about-intro {
+  display: grid;
+  grid-template-columns: 1fr 0.78fr;
+  gap: 64px;
+  align-items: stretch;
+  margin-top: 14px;
+}
+.about-intro-text .page-h1 {
+  margin-bottom: 14px;
+}
+.about-intro-tagline {
+  font-family: 'Noto Serif TC', Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
   font-size: 22px;
+  line-height: 1.5;
   color: var(--primary);
-  margin-bottom: 12px;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.3px;
+  margin-bottom: 22px;
 }
-.story h2 {
-  font-size: 36px; font-weight: 700;
-  letter-spacing: -0.5px; line-height: 1.2;
-  color: var(--ink);
-  margin-bottom: 20px;
+.about-intro-text .page-header-sub {
+  max-width: 56ch;
+  margin-bottom: 24px;
 }
-.story p {
-  font-size: 16px; line-height: 1.7;
+.about-intro-body {
+  border-top: 1px solid var(--hairline-soft);
+  padding-top: 22px;
+}
+.about-intro-body p {
+  font-size: 16px;
+  line-height: 1.8;
   color: var(--body);
   margin-bottom: 16px;
+  max-width: 56ch;
 }
-.story-img {
-  aspect-ratio: 4/3;
-  max-width: 460px;
-  margin-left: auto;
+.about-intro-body p:last-child { margin-bottom: 0; }
+.about-intro-img {
+  position: relative;
   border-radius: var(--rounded-md);
   overflow: hidden;
   background: var(--surface-strong);
 }
-.story-img img { width: 100%; height: 100%; object-fit: cover; }
-.story-reverse { direction: rtl; }
-.story-reverse > * { direction: ltr; }
+.about-intro-img img {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
 
 /* ─── BENEFITS GRID ─── */
 .benefits {
-  padding: 80px var(--pad-x);
+  padding: 56px var(--pad-x);
   border-top: 1px solid var(--hairline-soft);
   border-bottom: 1px solid var(--hairline-soft);
 }
@@ -110,7 +127,7 @@
 
 /* ─── PROCESS / TIMELINE ─── */
 .process {
-  padding: 80px var(--pad-x);
+  padding: 56px var(--pad-x);
 }
 .process-inner {
   max-width: var(--container); margin: 0 auto;
@@ -153,7 +170,7 @@
 
 /* ─── NOTES / WARNINGS ─── */
 .notes {
-  padding: 64px var(--pad-x);
+  padding: 40px var(--pad-x);
 }
 .notes-inner {
   max-width: 980px; margin: 0 auto;
@@ -190,7 +207,7 @@
 
 /* ─── FAQ ─── */
 .faq {
-  padding: 80px var(--pad-x);
+  padding: 56px var(--pad-x);
 }
 .faq-inner {
   max-width: 880px; margin: 0 auto;
@@ -226,8 +243,13 @@
 }
 
 @media (max-width: 900px) {
-  .story { grid-template-columns: 1fr; gap: 32px; }
-  .story h2 { font-size: 26px; }
+  .about-intro-wrap { padding-bottom: 48px; }
+  .about-intro {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .about-intro-img { aspect-ratio: 4/3; }
+  .about-intro-tagline { font-size: 18px; }
   .benefits-grid { grid-template-columns: 1fr; }
   .process-steps { grid-template-columns: 1fr 1fr; gap: 32px 16px; }
   .process-steps::before { display: none; }

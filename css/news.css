@@ -103,7 +103,7 @@
 .news-list {
   max-width: calc(var(--container) + 2 * var(--pad-x));
   margin: 0 auto;
-  padding: 48px var(--pad-x) 80px;
+  padding: 32px var(--pad-x) 56px;
 }
 .news-list-grid {
   display: grid; grid-template-columns: repeat(3, 1fr);
